@@ -31,6 +31,8 @@ nav .in{display:flex;align-items:center;gap:22px}
 nav .links{display:flex;gap:22px;font-size:14px;color:var(--mute)}
 nav .links a{text-decoration:none}
 nav .links a:hover{color:var(--ink)}
+.lang{font-size:14px;font-weight:600;text-decoration:none;color:var(--mute);padding:6px 10px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line2)}
+.lang:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px/1 Inter,"Noto Sans KR",sans-serif;text-decoration:none;background:var(--blue);color:#fff;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,background .15s}
 .btn:hover{background:var(--blue2);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
@@ -188,6 +190,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <nav><div class="in">
   <a class="brand" href="#top"><img src="{{ICON}}" alt="">Second Trash</a>
   <div class="links"><a href="#why">왜 필요한가</a><a href="#how">작동 방식</a><a href="#cap">보관 용량</a><a href="#adv">장점</a><a href="#price">가격</a><a href="#faq">질문</a></div>
+  <a class="lang" href="en/" hreflang="en" lang="en">English</a>
   <a class="btn sm dl" href="#price">다운로드</a>
 </div></nav>
 
