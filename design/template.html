@@ -1,0 +1,410 @@
+<title>Second Trash</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a calm, premium Mac utility launch page
+   IDEA the macOS desktop itself: menu bar, Finder window, the vault drawn as a second bin beside the first
+   PICTURE a wide desktop scene: Finder window receiving the restored file, menu bar dropdown of emptied files, a route from Trash to Vault to folder
+   COLOUR {{VARIANT}}: app-icon blue #2F7CF6 leads, one green for "restored", neutrals leaning blue
+   TYPE Noto Sans KR 900 display + Inter/Noto Sans KR text
+   LAYOUT laptop: title across the top, scene full width beneath; phone: title, scene cropped to the menu, buttons */
+{{PALETTE}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+h1,h2,h3{margin:0;font-family:"Noto Sans KR",Inter,sans-serif;letter-spacing:-.025em;line-height:1.12}
+h2{font-size:clamp(30px,4vw,48px);font-weight:900;max-width:22ch}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--mute);max-width:640px;margin-top:16px}
+.alt{background:var(--alt)}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navbg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav .in{display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;margin-right:auto;font-size:16px}
+.brand img{width:30px;height:30px}
+nav .links{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px/1 Inter,"Noto Sans KR",sans-serif;text-decoration:none;background:var(--blue);color:#fff;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,background .15s}
+.btn:hover{background:var(--blue2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
+.btn.ghost:hover{background:var(--alt)}
+.btn.sm{min-height:36px;padding:0 16px;font-size:14px}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+/* hero */
+.hero{padding-bottom:0;padding-top:clamp(40px,5vw,72px);overflow:hidden;position:relative;background:var(--herobg)}
+.hero .top{display:grid;gap:28px;align-items:end}
+@media(min-width:900px){.hero .top{grid-template-columns:minmax(0,1fr) auto}}
+.hero h1{font-size:clamp(40px,6.4vw,80px);font-weight:900;max-width:13ch;line-height:1.05}
+.hero h1 span{display:block;color:var(--blue)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;align-items:center}
+.side-hero{display:grid;justify-items:end;gap:22px}
+.side-hero img{width:clamp(150px,15vw,210px);filter:drop-shadow(0 24px 34px var(--shade))}
+@media(max-width:899px){.side-hero{justify-items:start}.side-hero img{display:none}}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:4px 28px;font-size:14px;color:var(--mute);padding-bottom:6px}
+.facts b{display:block;font:800 22px/1.2 Inter,sans-serif;color:var(--ink);letter-spacing:-.02em}
+/* scene */
+.scene{position:relative;margin-top:clamp(40px,5vw,64px);border-radius:22px 22px 0 0;overflow:hidden;background:var(--wall);min-height:470px;box-shadow:0 0 0 1px var(--line)}
+.scene>svg.wall{position:absolute;inset:0;width:100%;height:100%}
+.mbar{position:relative;z-index:2;display:flex;align-items:center;gap:20px;height:32px;padding:0 16px;background:var(--mbar);backdrop-filter:blur(20px);color:var(--mbink);font-size:13px}
+.mbar b{font-weight:700}
+.mbar .sp{margin-left:auto}
+.mbar .ic{display:inline-flex;align-items:center;justify-content:center;width:28px;height:22px;border-radius:5px;background:var(--mbsel)}
+.mbar .ic img{width:17px;height:17px}
+.desk{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:28px;padding:22px clamp(16px,3vw,40px) 0;align-items:start}
+.win{background:var(--win);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;margin-top:56px;color:var(--wink)}
+.win .tb{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;background:var(--wintb);border-bottom:1px solid var(--winline);font-size:13px;font-weight:600}
+.dots{display:flex;gap:7px;margin-right:10px}.dots i{width:12px;height:12px;border-radius:50%;background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
+.win .body{display:grid;grid-template-columns:150px minmax(0,1fr);min-height:300px}
+.side{background:var(--winside);padding:12px 10px;font-size:13px;color:var(--wmute);border-right:1px solid var(--winline)}
+.side div{padding:5px 8px;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .on{background:var(--winsel);color:var(--wink);font-weight:600}
+.side small{display:block;font-size:11px;font-weight:600;margin:10px 8px 4px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:18px 8px;padding:22px 16px;align-content:start}
+.fl{display:grid;justify-items:center;gap:6px;font-size:12px;text-align:center;color:var(--wink);padding:6px 4px;border-radius:8px}
+.fl svg{width:46px;height:54px}
+.fl.new{background:color-mix(in srgb,var(--ok) 16%,transparent);box-shadow:inset 0 0 0 1.5px var(--ok)}
+.fl.new span{font-weight:600}
+.menu{background:var(--menu);color:var(--wink);border-radius:12px;box-shadow:var(--shadow);padding:7px;font-size:14px;backdrop-filter:blur(24px)}
+.menu .hd{display:flex;justify-content:space-between;padding:7px 10px 9px;color:var(--wmute);font-size:13px}
+.row{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 10px;border-radius:7px}
+.row .nm{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .pt{font-size:12px;color:var(--wmute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .tm{font-size:12px;color:var(--wmute);white-space:nowrap}
+.row.on{background:var(--blue);color:#fff}
+.row.on .pt,.row.on .tm{color:rgba(255,255,255,.85)}
+.row.done .tm{color:var(--ok);font-weight:700}
+.fi{width:22px;height:26px}
+.menu hr{border:0;border-top:1px solid var(--winline);margin:6px 8px}
+.meter{height:6px;border-radius:9px;background:var(--winline);margin:6px 10px 4px;overflow:hidden}
+.meter i{display:block;height:100%;width:38%;background:var(--blue);border-radius:9px}
+.menu .ft{display:flex;justify-content:space-between;padding:4px 10px 6px;font-size:12.5px;color:var(--wmute)}
+.toast{position:absolute;z-index:3;left:clamp(16px,6vw,90px);bottom:26px;display:flex;gap:12px;align-items:center;background:var(--menu);color:var(--wink);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:var(--shadow);max-width:340px}
+.toast .ck{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-weight:800}
+.toast small{display:block;color:var(--wmute);font-size:12.5px}
+@media(prefers-reduced-motion:no-preference){.row.pulse{animation:pl 2.6s ease-in-out infinite}.toast{animation:up .7s .4s both cubic-bezier(.2,.8,.2,1)}}
+@keyframes pl{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 35%,transparent)}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+@media(max-width:860px){.desk{grid-template-columns:minmax(0,1fr)}.win{display:none}.menu{max-width:440px;margin:0 auto;width:100%}.scene{min-height:0;padding-bottom:110px}.toast{left:16px;right:16px;max-width:none}.mbar .hide{display:none}nav .links{display:none}.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* compare */
+.cmp{display:grid;gap:18px;margin-top:40px}
+@media(min-width:780px){.cmp{grid-template-columns:1fr 1fr}}
+.col{border-radius:22px;padding:30px;border:1px solid var(--line);background:var(--card)}
+.col.us{background:var(--blue);color:#fff;border-color:transparent}
+.col h3{margin-bottom:18px;font-size:21px}
+.col ul{margin:0;padding:0;list-style:none;display:grid;gap:16px}
+.col li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-weight:600}
+.col li small{display:block;color:var(--mute);font-size:14.5px;font-weight:400;margin-top:2px}
+.col.us li small{color:rgba(255,255,255,.85)}
+.mk{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;font-weight:900;background:var(--alt);color:var(--warn)}
+.us .mk{background:rgba(255,255,255,.2);color:#fff}
+/* route */
+.route{position:relative;display:grid;gap:18px;margin-top:48px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.route::before{content:"";position:absolute;left:8%;right:8%;top:43px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--line2),var(--blue) 35%,var(--blue) 65%,var(--ok))}
+.st{position:relative;text-align:left}
+.st .dot{position:relative;width:90px;height:90px;border-radius:26px;display:grid;place-items:center;background:var(--card);box-shadow:0 0 0 1px var(--line),0 10px 30px -12px var(--shade);margin-bottom:20px}
+.st .dot svg{width:50px;height:50px}
+.st.key .dot{background:var(--blue);box-shadow:0 14px 36px -12px var(--blue)}
+.st h3 span{color:var(--blue);margin-right:6px}
+.st p{color:var(--mute);font-size:15px;margin-top:6px;max-width:30ch}
+@media(max-width:780px){.route{grid-template-columns:minmax(0,1fr);gap:26px}.route::before{left:43px;right:auto;top:20px;bottom:20px;width:4px;height:auto;background:linear-gradient(180deg,var(--line2),var(--blue) 35%,var(--blue) 65%,var(--ok))}.st{display:grid;grid-template-columns:90px minmax(0,1fr);gap:0 18px;align-items:center}.st .dot{margin:0}}
+/* capacity */
+.cap{display:grid;gap:32px;margin-top:40px;align-items:start}
+@media(min-width:900px){.cap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.gb{font:800 clamp(56px,7vw,84px)/1 Inter,sans-serif;letter-spacing:-.04em;color:var(--blue);white-space:nowrap;margin-top:6px}
+.tier{display:inline-block;margin-left:10px;font:700 14px/1 Inter,sans-serif;letter-spacing:0;padding:6px 10px;border-radius:99px;vertical-align:middle;background:var(--alt);color:var(--mute)}
+.tier.pro{background:var(--blue);color:#fff}
+input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin-top:16px}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.stat{display:flex;gap:32px;margin-top:20px}
+.stat div{font-size:14px;color:var(--mute)}
+.stat b{display:block;font:800 28px/1.2 Inter,sans-serif;color:var(--ink)}
+.files{display:grid;gap:7px}
+.f{display:grid;grid-template-columns:minmax(0,1fr) 70px 76px;gap:10px;align-items:center;font-size:14px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.f .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.f .s{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.f .t{font-size:12.5px;font-weight:700;text-align:right;color:var(--ok);white-space:nowrap}
+.f.gone{background:transparent;color:var(--mute);border-style:dashed}
+.f.gone .n{text-decoration:line-through}
+.f.gone .t{color:var(--warn)}
+/* features */
+.feat{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+@media(min-width:960px){.feat{grid-template-columns:repeat(3,minmax(0,1fr))}.ft1{grid-column:span 2}.ft7{grid-column:span 2}}
+.ad{padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.ad .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue);margin-bottom:16px}
+.ad .ico svg{width:24px;height:24px}
+.ad p{color:var(--mute);font-size:15px;margin-top:8px}
+.ad.ft1{background:var(--blue);color:#fff;border-color:transparent}
+.ad.ft1 p{color:rgba(255,255,255,.88)}
+.ad.ft1 .ico{background:rgba(255,255,255,.18);color:#fff}
+/* steps */
+.steps{display:grid;gap:18px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.step .k{font:800 56px/1 Inter,sans-serif;color:var(--blue);letter-spacing:-.04em}
+.step h3{margin-top:12px}
+.step p{color:var(--mute);font-size:15px;margin-top:8px}
+kbd{font:600 13px Inter,sans-serif;padding:1px 6px;border-radius:6px;border:1px solid var(--line2);background:var(--card)}
+.req{margin-top:36px;padding:16px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px;color:var(--mute)}
+.req b{color:var(--ink)}
+/* pricing */
+.price{display:grid;gap:18px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));max-width:920px}
+.plan{border-radius:24px;padding:32px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:16px}
+.plan.pro{background:linear-gradient(160deg,var(--blue),var(--blue3));color:#fff;border-color:transparent;box-shadow:0 30px 60px -30px var(--blue)}
+.plan .amt{font:800 clamp(40px,4.4vw,52px)/1 Inter,sans-serif;letter-spacing:-.03em}
+.plan .amt small{font:500 15px/1 "Noto Sans KR",sans-serif;opacity:.8;margin-left:8px;letter-spacing:0}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:11px;flex:1}
+.plan li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.plan li::before{content:"✓";font-weight:900;color:var(--ok)}
+.plan.pro li::before{color:#fff}
+.plan .btn{align-self:flex-start}
+.plan.pro .btn{background:#fff;color:var(--blue3)}
+.small{font-size:14px;color:var(--mute);margin-top:20px;max-width:760px}
+/* faq */
+.faq{margin-top:36px;display:grid;gap:10px;max-width:860px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 22px}
+summary{cursor:pointer;font-weight:700;padding:18px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-weight:400;font-size:22px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:18px;color:var(--mute)}
+/* end */
+.end{background:var(--endbg);color:#fff;overflow:hidden}
+.end .in{display:grid;gap:32px;align-items:center}
+@media(min-width:820px){.end .in{grid-template-columns:auto 1fr}}
+.end img{width:150px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.end h2{color:#fff}
+.end p{color:rgba(255,255,255,.82);max-width:560px;margin-top:12px}
+.end .btn{background:#fff;color:#0b1a3a}
+.end .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+footer{font-size:14px;color:var(--mute);padding-block:30px}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+
+<nav><div class="in">
+  <a class="brand" href="#top"><img src="{{ICON}}" alt="">Second Trash</a>
+  <div class="links"><a href="#why">왜 필요한가</a><a href="#how">작동 방식</a><a href="#cap">보관 용량</a><a href="#adv">장점</a><a href="#price">가격</a><a href="#faq">질문</a></div>
+  <a class="btn sm dl" href="#price">다운로드</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="in">
+  <div class="top">
+    <div>
+      <h1>휴지통을 비워도, <span>파일은 제자리로.</span></h1>
+      <p class="lead">Second Trash는 Mac의 두 번째 휴지통입니다. 휴지통에 들어온 파일을 원래 경로와 함께 따로 보관해 두었다가, 필요할 때 클릭 한 번으로 원래 폴더에 되돌려 놓습니다.</p>
+      <div class="cta"><a class="btn dl" href="#price">무료 다운로드</a><a class="btn ghost" href="#price">Pro 버전 보기</a></div>
+    </div>
+    <div class="side-hero"><img src="{{ICON}}" alt=""><div class="facts"><div><b>1클릭</b>원래 위치로 복구</div><div><b>10GB</b>Pro 최대 보관</div><div><b>8개</b>지원 언어</div></div></div>
+  </div>
+
+  <div class="scene" aria-label="메뉴 막대에서 Second Trash로 파일을 복구하는 모습">
+    <svg class="wall" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient></defs>
+      <rect width="1200" height="520" fill="url(#wg)"/>
+      <path d="M0 360 C 240 280 420 420 640 330 S 1000 250 1200 300 V520 H0Z" fill="var(--w3)" opacity=".55"/>
+      <path d="M0 430 C 300 360 520 470 800 400 S 1080 380 1200 410 V520 H0Z" fill="var(--w4)" opacity=".6"/>
+    </svg>
+    <div class="mbar"><b></b><b>Finder</b><span class="hide">파일</span><span class="hide">편집</span><span class="hide">보기</span><span class="hide">이동</span><span class="sp"></span><span class="hide">수 12월 2일 오후 9:41</span><span class="ic"><img src="{{ICON}}" alt=""></span></div>
+    <div class="desk">
+      <div class="win">
+        <div class="tb"><span class="dots"><i></i><i></i><i></i></span>2026 기획</div>
+        <div class="body">
+          <div class="side"><small>즐겨찾기</small><div>최근 항목</div><div>응용 프로그램</div><div>데스크탑</div><div class="on">문서</div><div>다운로드</div><small>위치</small><div>iCloud Drive</div></div>
+          <div class="grid" id="fgrid"></div>
+        </div>
+      </div>
+      <div class="menu">
+        <div class="hd"><span>최근 삭제한 파일</span><span>누르면 복구</span></div>
+        <div id="rows"></div>
+        <hr>
+        <div class="meter"><i></i></div>
+        <div class="ft"><span>보관 중 214개 · 0.38 / 1 GB</span><span>보관함 열기 <kbd>⌘O</kbd></span></div>
+      </div>
+    </div>
+    <div class="toast"><span class="ck">✓</span><div><b>사업계획서_최종.key 복구됨</b><small>~/Documents/2026 기획</small></div></div>
+  </div>
+</div></header>
+
+<section class="band" id="why"><div class="in">
+  <h2>휴지통을 비우면, 되돌릴 길이 거의 없습니다.</h2>
+  <p class="lead">휴지통은 실수를 한 번 막아 주지만 "휴지통 비우기"를 누르는 순간 그 안전망은 사라집니다. 기존 복구 프로그램으로는 이 문제가 잘 풀리지 않았습니다.</p>
+  <div class="cmp">
+    <div class="col">
+      <h3>기존 삭제 복구 프로그램</h3>
+      <ul>
+        <li><span class="mk">✕</span><span>비운 파일을 잘 찾지 못합니다<small>디스크 흔적을 뒤지는 방식이라 SSD와 APFS 환경에서는 금방 지워져 버립니다.</small></span></li>
+        <li><span class="mk">✕</span><span>원래 이름과 위치를 잃습니다<small>번호 붙은 파일 더미로 나와 하나하나 열어 봐야 합니다.</small></span></li>
+        <li><span class="mk">✕</span><span>쓰는 방법이 어렵습니다<small>디스크 선택, 정밀 스캔, 복구 폴더 지정에 오랜 스캔 시간까지.</small></span></li>
+        <li><span class="mk">✕</span><span>일이 터진 뒤에야 쓰는 도구입니다<small>미리 준비할 방법이 없어 늘 사후 수습이 됩니다.</small></span></li>
+      </ul>
+    </div>
+    <div class="col us">
+      <h3>Second Trash</h3>
+      <ul>
+        <li><span class="mk">✓</span><span>지워지기 전에 미리 한 부 보관합니다<small>운에 맡기지 않고, 보관해 둔 파일을 되돌립니다.</small></span></li>
+        <li><span class="mk">✓</span><span>원래 이름, 원래 폴더로 돌아갑니다<small>지운 순간의 경로를 함께 기록하고, 복구 후 Finder에서 바로 보여 줍니다.</small></span></li>
+        <li><span class="mk">✓</span><span>휴지통처럼 쉽습니다<small>메뉴 막대에서 파일 이름을 누르면 끝. 스캔도 설정도 없습니다.</small></span></li>
+        <li><span class="mk">✓</span><span>평소엔 신경 쓸 일이 없습니다<small>로그인할 때 자동으로 켜져 조용히 지켜봅니다.</small></span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="how"><div class="in">
+  <h2>휴지통 뒤에 휴지통을 하나 더.</h2>
+  <p class="lead">파일이 휴지통에 들어오는 순간 원래 경로까지 기록해 별도 보관함에 한 부 남깁니다. 휴지통을 비워도 보관함은 그대로이고, 복구는 파일을 제자리로 옮기는 것으로 끝납니다.</p>
+  <div class="route">
+    <div class="st"><div class="dot"><svg viewBox="0 0 56 56"><rect x="12" y="6" width="28" height="38" rx="4" fill="var(--alt)" stroke="var(--mute)" stroke-width="2.5"/><path d="M30 6v10h10" fill="none" stroke="var(--mute)" stroke-width="2.5"/><path d="M36 38l12 10" stroke="var(--warn)" stroke-width="3.5" stroke-linecap="round"/></svg></div><div><h3><span>1</span>Finder에서 삭제</h3><p>평소처럼 파일을 휴지통으로 옮깁니다.</p></div></div>
+    <div class="st key"><div class="dot"><svg viewBox="0 0 56 56"><path d="M13 16h30l-3 32H16z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="28" cy="16" rx="15" ry="4" fill="#fff"/><path d="M22 32l5 5 8-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h3><span>2</span>경로와 함께 보관</h3><p>원래 위치를 기록하고 보관함에 복제합니다. APFS 복제라 공간을 두 배로 쓰지 않습니다.</p></div></div>
+    <div class="st"><div class="dot"><svg viewBox="0 0 56 56"><path d="M13 16h30l-3 32H16z" fill="none" stroke="var(--mute)" stroke-width="2.5" stroke-dasharray="4 4" stroke-linejoin="round"/><ellipse cx="28" cy="16" rx="15" ry="4" fill="none" stroke="var(--mute)" stroke-width="2.5"/></svg></div><div><h3><span>3</span>휴지통 비우기</h3><p>휴지통은 비워져도 보관함의 파일은 그대로 남습니다.</p></div></div>
+    <div class="st"><div class="dot"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="22" fill="var(--ok)"/><path d="M33 18a12 12 0 1 0 6 9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M31 12l10 6-9 5z" fill="#fff"/></svg></div><div><h3><span>4</span>클릭 한 번 복구</h3><p>원래 폴더, 원래 이름으로 돌아갑니다. 같은 이름이 있으면 "(복구됨)"을 붙여 덮어쓰지 않습니다.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="cap"><div class="in">
+  <h2>용량은 직접 정하고, 넘치면 알아서 정리합니다.</h2>
+  <p class="lead">보관함은 기본 1GB이고, Pro 버전에서는 최대 10GB까지 고를 수 있습니다. 가득 차면 가장 오래된 파일부터 자동으로 지워지며, 이렇게 지워진 파일은 복구할 수 없습니다.</p>
+  <div class="cap">
+    <div class="panel">
+      <div style="color:var(--mute);font-size:14px">보관함 용량</div>
+      <div class="gb"><span id="gb">1 GB</span><span class="tier" id="tier">무료</span></div>
+      <input type="range" id="cap-range" min="1" max="10" step="1" value="1" aria-label="보관함 용량(GB)">
+      <div class="ticks"><span>1 GB (무료)</span><span>10 GB (Pro)</span></div>
+      <div class="stat"><div><b id="kept">0</b>보관 중</div><div><b id="gone">0</b>자동 삭제됨</div></div>
+      <p style="font-size:13px;color:var(--mute);margin-top:16px">오른쪽 목록은 예시 파일입니다. 막대를 움직여 보세요.</p>
+    </div>
+    <div class="files" id="files" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="adv"><div class="in">
+  <h2>Second Trash의 7가지 장점</h2>
+  <div class="feat" id="advs"></div>
+</div></section>
+
+<section class="band" id="use"><div class="in">
+  <h2>사용 방법은 세 단계면 충분합니다.</h2>
+  <div class="steps">
+    <div class="step"><div class="k">1</div><h3>설치하고 권한 켜기</h3><p>처음 실행하면 안내 창이 뜹니다. 시스템 설정의 "전체 디스크 접근 권한"에서 Second Trash를 켭니다.</p></div>
+    <div class="step"><div class="k">2</div><h3>평소처럼 지우기</h3><p>Finder에서 파일을 휴지통에 넣고 비웁니다. 메뉴 막대 아이콘에 보관된 개수와 사용 용량이 표시됩니다.</p></div>
+    <div class="step"><div class="k">3</div><h3>필요할 때 되돌리기</h3><p>메뉴 막대에서 최근 지운 파일을 고르거나, "보관함 열기"(<kbd>⌘O</kbd>)에서 이름이나 원래 위치로 검색해 더블클릭합니다.</p></div>
+  </div>
+  <div class="req"><b>요구사항</b> · macOS 13 Ventura 이상, Apple 실리콘과 Intel Mac 모두 지원. 한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 프랑스어, 독일어.</div>
+</div></section>
+
+<section class="band alt" id="price"><div class="in">
+  <h2>무료로 시작하고, 더 필요하면 Pro로.</h2>
+  <p class="lead">기본 기능은 모두 무료입니다. 더 많은 파일을 오래 보관하고 싶다면 Pro를 한 번만 구매하세요. 구독이 아닙니다.</p>
+  <div class="price">
+    <div class="plan">
+      <h3>무료</h3>
+      <div class="amt">₩0</div>
+      <ul>
+        <li>휴지통을 비운 파일 자동 보관</li>
+        <li>원래 위치로 클릭 한 번 복구</li>
+        <li>보관함 검색 · 암호 잠금</li>
+        <li>보관함 용량 최대 1GB</li>
+      </ul>
+      <a class="btn dl" href="#">무료 다운로드 (DMG)</a>
+    </div>
+    <div class="plan pro">
+      <h3>Pro</h3>
+      <div class="amt"><span class="price-tag">$9.99</span><small>한 번 구매</small></div>
+      <ul>
+        <li>무료 버전의 모든 기능</li>
+        <li>보관함 용량 최대 10GB</li>
+        <li>휴지통을 거치지 않고 즉시 삭제한 파일도 보관</li>
+        <li>앞으로 추가되는 Pro 기능 포함</li>
+        <li>Mac 2대까지 사용</li>
+      </ul>
+      <a class="btn buy" href="#">Pro 구매하기</a>
+    </div>
+  </div>
+  <p class="small">Pro는 앱 안에서 바로 켤 수 있습니다. 무료 버전을 설치한 뒤 구매 이메일의 라이선스 키를 메뉴 막대의 "⭐ Pro로 업그레이드 → 라이선스 키 입력"에 붙여 넣으세요. 결제와 세금 처리는 Polar가 맡습니다.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="in">
+  <h2>자주 묻는 질문</h2>
+  <div class="faq">
+    <details open><summary>왜 전체 디스크 접근 권한이 필요한가요?</summary><p>macOS는 휴지통 폴더를 보호해서, 이 권한이 있어야 휴지통에 들어온 파일을 볼 수 있습니다. Second Trash는 이 권한을 휴지통 감시와 보관에만 씁니다.</p></details>
+    <details><summary>파일이 외부로 전송되나요?</summary><p>아니요. 보관함은 내 Mac의 사용자 폴더 안에 있고, 파일을 외부 서버로 보내지 않습니다.</p></details>
+    <details><summary>용량이 차서 지워진 파일도 되살릴 수 있나요?</summary><p>없습니다. 오래된 순서로 자동 삭제된 파일과 보관함에서 영구 삭제한 파일은 복구할 수 없으니, 중요한 파일을 자주 지운다면 용량을 넓게 잡아 두세요.</p></details>
+    <details><summary>보관되지 않는 경우도 있나요?</summary><p>무료 버전에서는 휴지통을 거치지 않고 바로 지운 파일(예: "즉시 삭제", 터미널의 rm 명령)이 보관되지 않습니다. Pro의 "즉시 삭제 보호"를 켜면 지정한 폴더(시동 디스크 안)에서 바로 지운 파일도 보관합니다. 외장 디스크의 휴지통에 들어간 파일과 Second Trash가 켜지기 전에 이미 휴지통에 있던 파일은 보관되지 않습니다.</p></details>
+    <details><summary>원래 위치를 모르는 파일은 어디로 복구되나요?</summary><p>홈 폴더와 응용 프로그램 폴더 밖에서 지운 파일처럼 원래 위치를 알 수 없는 경우에는 바탕화면으로 복구됩니다.</p></details>
+    <details><summary>무료 버전과 Pro는 무엇이 다른가요?</summary><p>보관과 복구 기능은 같습니다. 무료 버전은 보관함을 1GB까지, Pro는 10GB까지 쓸 수 있고 즉시 삭제 보호가 추가됩니다. 앞으로 추가될 Pro 기능도 같은 키로 쓸 수 있습니다.</p></details>
+    <details><summary>Mac을 바꾸면 Pro를 다시 사야 하나요?</summary><p>아니요. 메뉴의 "⭐ Second Trash Pro → 이 Mac에서 라이선스 해제"를 누른 뒤 새 Mac에서 같은 키를 입력하면 됩니다. 한 키로 Mac 2대까지 함께 쓸 수 있습니다.</p></details>
+    <details><summary>Windows에서도 쓸 수 있나요?</summary><p>Windows용 버전을 개발하고 있습니다. 휴지통을 비운 파일을 보관하고 되돌리는 방식은 Mac 버전과 같습니다.</p></details>
+  </div>
+</div></section>
+
+<section class="band end"><div class="in">
+  <img src="{{ICON}}" alt="">
+  <div>
+    <h2>지운 파일에 두 번째 기회를.</h2>
+    <p>무료로 내려받아 바로 써 보세요. macOS 13 이상, Apple 실리콘과 Intel Mac 모두 지원합니다.</p>
+    <div class="cta"><a class="btn dl" href="#">무료 다운로드</a><a class="btn ghost" href="#price">Pro 버전 보기</a></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="in"><span>Second Trash (세컨 휴지통) · Mac용 휴지통 보완 앱</span><span>© 2026 Second Trash</span></div></footer>
+
+<script>
+// ▼ 판매·다운로드 주소 (여기 세 줄만 바꾸면 됩니다)
+const DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg";
+const BUY_URL = "https://buy.polar.sh/polar_cl_mHLp7INUAfR2G46XzkiNwdncIAjFyd5ol7PYg2UnPqo";
+const PRICE = "$9.99";
+{
+document.querySelectorAll('a.dl').forEach(a => { a.href = DOWNLOAD_URL; });
+document.querySelectorAll('.price-tag').forEach(e => { e.textContent = PRICE; });
+document.querySelectorAll('a.buy').forEach(a => {
+  if (BUY_URL) { a.href = BUY_URL; } else { a.textContent = "Pro 곧 출시"; a.setAttribute('aria-disabled', 'true'); }
+});
+
+const doc=(c,big)=>`<svg ${big?'':'class="fi"'} viewBox="0 0 24 28"><path d="M3 1.5h12l6 6v19H3z" fill="${c}"/><path d="M15 1.5v6h6" fill="rgba(255,255,255,.55)"/></svg>`;
+const recent=[
+ ["사업계획서_최종.key","~/Documents/2026 기획","복구됨","#f59e0b","done"],
+ ["제주 여행 사진","~/Pictures/2026","3분 전","#22c55e","on pulse"],
+ ["견적서_11월.pdf","~/Downloads","12분 전","#ef4444",""],
+ ["회의록 1128.docx","~/Desktop","어제","#3b82f6",""],
+ ["프로젝트 백업.zip","~/Documents/Archive","11월 27일","#8b5cf6",""]
+];
+document.getElementById('rows').innerHTML=recent.map(r=>`<div class="row ${r[4]}">${doc(r[3])}<div><div class="nm">${r[0]}</div><div class="pt">${r[1]}</div></div><span class="tm">${r[2]}</span></div>`).join('');
+const fg=[["예산안_v3.numbers","#22c55e"],["시장조사.pdf","#ef4444"],["사업계획서_최종.key","#f59e0b","new"],["팀 일정.ics","#3b82f6"],["로고 시안.png","#8b5cf6"],["회의록 1201.docx","#3b82f6"]];
+document.getElementById('fgrid').innerHTML=fg.map(f=>`<div class="fl ${f[2]||''}">${doc(f[1],1)}<span>${f[0]}</span></div>`).join('');
+
+const files=[["회의록 1201.docx",0.05,"오늘"],["견적서_11월.pdf",0.02,"오늘"],["제주 여행 사진",1.6,"어제"],["발표 영상_v2.mov",2.4,"3일 전"],["디자인 시안.sketch",0.35,"5일 전"],["프로젝트 백업.zip",3.1,"1주 전"],["음성 메모 모음",0.4,"2주 전"],["오래된 가계부.xlsx",0.08,"3주 전"],["설치 파일.dmg",1.2,"1달 전"]];
+const R=document.getElementById('cap-range');
+const draw=()=>{const cap=+R.value;let used=0,k=0,g=0;
+ document.getElementById('gb').textContent=cap+' GB';
+ const t=document.getElementById('tier');t.textContent=cap>1?'Pro':'무료';t.className='tier'+(cap>1?' pro':'');
+ document.getElementById('files').innerHTML=files.map(f=>{const fit=used+f[1]<=cap;if(fit){used+=f[1];k++}else g++;
+  const sz=f[1]<1?Math.round(f[1]*1000)+' MB':f[1].toFixed(1)+' GB';
+  return `<div class="f ${fit?'':'gone'}"><span class="n">${f[0]} · ${f[2]}</span><span class="s">${sz}</span><span class="t">${fit?'보관 중':'자동 삭제'}</span></div>`}).join('');
+ document.getElementById('kept').textContent=k+'개';document.getElementById('gone').textContent=g+'개';};
+R.addEventListener('input',draw);draw();
+
+const I={
+ shield:'<path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+ pin:'<path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/>',
+ click:'<path d="M9 4v9l2.5-2 2 5 2-1-2-5h3.5z" fill="currentColor"/><path d="M4 8H2M6 3.5L4.5 2M11 2v-1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+ moon:'<path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+ disk:'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16.5" cy="15" r="1.4" fill="currentColor"/>',
+ gauge:'<path d="M4 17a8 8 0 1116 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 17l4-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+ lock:'<rect x="5" y="10" width="14" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2"/>'
+};
+const adv=[
+ ["shield","휴지통을 비운 뒤에도 확실하게 복구","디스크에 흔적이 남아 있기를 바라는 방식이 아니라, 미리 보관해 둔 파일을 되돌리기 때문에 결과가 운에 달려 있지 않습니다."],
+ ["pin","원래 이름과 위치 그대로","지운 순간의 경로를 기록해 원래 폴더의 원래 이름으로 돌아가고 Finder에서 바로 보여 줍니다. 같은 이름이 있으면 덮어쓰지 않고 \"(복구됨)\"을 붙입니다."],
+ ["click","휴지통처럼 쉽게","메뉴 막대에서 최근 지운 파일을 누르면 끝. 보관함 창에서는 이름이나 원래 위치로 검색해 여러 개를 한꺼번에 되돌립니다."],
+ ["moon","평소에는 신경 쓸 일 없이","로그인할 때 자동으로 켜져 메뉴 막대에 조용히 머뭅니다. 사용 습관을 바꿀 필요가 없습니다."],
+ ["disk","디스크를 아껴서","APFS 복제 기능으로 보관하기 때문에, 파일이 아직 휴지통에 있는 동안에는 공간을 두 배로 쓰지 않습니다."],
+ ["gauge","용량은 내가 정하고","무료 1GB, Pro는 최대 10GB까지. 가득 차면 가장 오래된 것부터 지워 디스크를 계속 차지하지 않습니다."],
+ ["lock","내 Mac 안에서만","보관함은 내 Mac의 사용자 폴더 안에 있고, 파일을 외부 서버로 보내지 않습니다. 원하면 암호로 잠글 수 있습니다."]
+];
+document.getElementById('advs').innerHTML=adv.map((a,i)=>`<div class="ad ft${i+1}"><span class="ico"><svg viewBox="0 0 24 24">${I[a[0]]}</svg></span><h3>${a[1]}</h3><p>${a[2]}</p></div>`).join('');
+}
+</script>
