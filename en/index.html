@@ -371,7 +371,19 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 const DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg";
 const BUY_URL = "https://buy.polar.sh/polar_cl_mHLp7INUAfR2G46XzkiNwdncIAjFyd5ol7PYg2UnPqo";
 const PRICE = "$9.99";
+// ▼ 방문 통계(GoatCounter) 코드: 가입할 때 정한 이름. 비워 두면 통계를 보내지 않습니다.
+const GOATCOUNTER_CODE = "secondtrash";
 {
+// 방문·클릭 통계 (쿠키 없음, 개인 식별 정보 없음)
+if (GOATCOUNTER_CODE) {
+  const gc = document.createElement('script');
+  gc.async = true; gc.src = 'https://gc.zgo.at/count.js';
+  gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
+  document.head.appendChild(gc);
+}
+const track = (name) => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} };
+document.querySelectorAll('a.dl').forEach(a => a.addEventListener('click', () => track('download-mac-en')));
+document.querySelectorAll('a.buy').forEach(a => a.addEventListener('click', () => track('buy-pro-en')));
 document.querySelectorAll('a.dl').forEach(a => { a.href = DOWNLOAD_URL; });
 document.querySelectorAll('.price-tag').forEach(e => { e.textContent = PRICE; });
 document.querySelectorAll('a.buy').forEach(a => {
