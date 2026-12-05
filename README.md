@@ -1,6 +1,6 @@
 # Second Trash (세컨 휴지통)
 
-Mac의 두 번째 휴지통. 휴지통을 비운 파일을 원래 경로와 함께 보관해 두었다가, 필요할 때 클릭 한 번으로 원래 폴더에 되돌립니다.
+Mac과 Windows의 두 번째 휴지통. 휴지통을 비운 파일을 원래 경로와 함께 보관해 두었다가, 필요할 때 클릭 한 번으로 원래 폴더에 되돌립니다.
 
 ## 다운로드
 
@@ -9,6 +9,14 @@ Mac의 두 번째 휴지통. 휴지통을 비운 파일을 원래 경로와 함�
 - macOS 13 Ventura 이상, Apple 실리콘 · Intel Mac 모두 지원
 - Apple 공증을 받은 앱이라 경고 없이 설치됩니다.
 - 설치: DMG를 열고 Second Trash를 응용 프로그램 폴더로 끌어 넣은 뒤 실행 → 안내에 따라 "전체 디스크 접근 권한"을 켭니다.
+
+### Windows
+
+**[⬇︎ Windows용 내려받기 (SecondTrash-Setup.exe)](https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.8/SecondTrash-Setup.exe)** · [Windows 소개 페이지](https://befree00-dev.github.io/second-trash/windows/)
+
+- Windows 10 · 11 (64비트)
+- "Windows의 PC 보호" 창이 뜨면 "추가 정보 → 실행"을 누릅니다.
+- 윈도우 설치 파일은 `windows-v<버전>` 릴리스에 올립니다. 맥 DMG의 최신 링크가 바뀌지 않도록 이 릴리스는 "Set as the latest release"를 끄고 만듭니다.
 
 ## 무료와 Pro
 
