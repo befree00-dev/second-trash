@@ -1,6 +1,6 @@
 import re
 STORE_URL = "https://apps.microsoft.com/detail/9N5LBL9M73TC"
-WIN_URL = "https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.8/SecondTrash-Setup.exe"
+WIN_URL = "https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.10/SecondTrash-Setup.exe"
 
 WIN_CSS = """
 /* Windows scene: taskbar at the bottom, Explorer-style window controls */
