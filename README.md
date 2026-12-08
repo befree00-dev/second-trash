@@ -12,7 +12,7 @@ Mac과 Windows의 두 번째 휴지통. 휴지통을 비운 파일을 원래 경
 
 ### Windows
 
-**[⬇︎ Windows용 내려받기 (SecondTrash-Setup.exe)](https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.8/SecondTrash-Setup.exe)** · [Windows 소개 페이지](https://befree00-dev.github.io/second-trash/windows/)
+**[⬇︎ Windows용 내려받기 (SecondTrash-Setup.exe)](https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.10/SecondTrash-Setup.exe)** · [Windows 소개 페이지](https://befree00-dev.github.io/second-trash/windows/)
 
 - Windows 10 · 11 (64비트)
 - "Windows의 PC 보호" 창이 뜨면 "추가 정보 → 실행"을 누릅니다.
