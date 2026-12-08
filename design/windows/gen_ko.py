@@ -39,7 +39,7 @@ R = [
   '<div class="cta"><a class="btn dl" href="#">Windows용 무료 다운로드</a><a class="btn store" hidden href="#">Microsoft Store에서 받기</a><a class="btn ghost" href="../">Mac용 다운로드</a></div>'),
  ('<span>Second Trash (세컨 휴지통) · Mac용 휴지통 보완 앱 · <a href="windows/">Windows 버전</a></span><span><a href="privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>', '<span>Second Trash (세컨 휴지통) · Windows용 휴지통 보완 앱 · <a href="../">Mac 버전</a></span><span><a href="../privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>'),
  ('// ▼ 판매·다운로드 주소 (여기 세 줄만 바꾸면 됩니다)\nconst DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg";',
-  '// ▼ 판매·다운로드 주소 (여기 줄들만 바꾸면 됩니다)\n// 윈도우 설치 파일은 GitHub 릴리스 "windows-v버전"에 올립니다 (맥 DMG의 latest 링크와 섞이지 않도록)\nconst DOWNLOAD_URL = "' + WIN_URL + '";\n// Microsoft Store 주소 (심사 통과 후 넣으면 Store 버튼이 나타납니다. 예: https://apps.microsoft.com/detail/9XXXXXXXXXXX)\nconst STORE_URL = "";'),
+  '// ▼ 판매·다운로드 주소 (여기 줄들만 바꾸면 됩니다)\n// 윈도우 설치 파일은 GitHub 릴리스 "windows-v버전"에 올립니다 (맥 DMG의 latest 링크와 섞이지 않도록)\nconst DOWNLOAD_URL = "' + WIN_URL + '";\n// Microsoft Store 주소 (심사 통과 후 넣으면 Store 버튼이 나타납니다. 예: https://apps.microsoft.com/detail/9XXXXXXXXXXX)\nconst STORE_URL = "' + STORE_URL + '";'),
  ("track('download-mac-ko')", "track('download-win-ko')"),
  ("document.querySelectorAll('a.dl').forEach(a => { a.href = DOWNLOAD_URL; });",
   "document.querySelectorAll('a.dl').forEach(a => { a.href = DOWNLOAD_URL; });\ndocument.querySelectorAll('a.store').forEach(a => { if (STORE_URL) { a.href = STORE_URL; a.hidden = false; a.addEventListener('click', () => track('store-win-ko')); } });"),
@@ -65,7 +65,7 @@ s = re.sub(r'\["disk","디스크를 아껴서","[^"]*"\]', lambda m: '["disk","�
 faq = '''<div class="faq">
     <details open><summary>Shift+Delete로 지운 파일도 되살릴 수 있나요?</summary><p>Pro 버전에서 됩니다. 바탕 화면, 문서, 다운로드, 사진 같은 폴더와 C: 말고 다른 하드 드라이브, OneDrive·Dropbox 폴더에서 Shift+Delete로 지운 파일을 보관합니다. NTFS 드라이브에서만 작동해서 USB 메모리(FAT/exFAT), 네트워크 드라이브, Google Drive의 G: 드라이브에서는 Shift+Delete 보관이 되지 않습니다(휴지통으로 지운 파일은 보관됩니다).</p></details>
     <details><summary>OneDrive나 Google Drive에서 지운 파일도 되나요?</summary><p>네. OneDrive, Dropbox, Google Drive(G: 드라이브 포함)에서 휴지통으로 지운 파일을 보관합니다. 단, 컴퓨터에 내려받지 않은 "온라인 전용" 파일은 내용이 없어서 보관할 수 없습니다. 이런 파일은 각 서비스의 휴지통에서 복구하세요.</p></details>
-    <details><summary>"Windows의 PC 보호" 창이 떠요.</summary><p>아직 새 앱이라 Microsoft의 평판 점수가 쌓이지 않아서 뜨는 창입니다. "추가 정보 → 실행"을 누르면 설치됩니다. Microsoft Store 버전은 이 창 없이 설치되며 곧 공개됩니다.</p></details>
+    <details><summary>"Windows의 PC 보호" 창이 떠요.</summary><p>아직 새 앱이라 Microsoft의 평판 점수가 쌓이지 않아서 뜨는 창입니다. "추가 정보 → 실행"을 누르면 설치됩니다. <a href="https://apps.microsoft.com/detail/9N5LBL9M73TC">Microsoft Store 버전</a>은 이 창 없이 설치됩니다.</p></details>
     <details><summary>파일이 외부로 전송되나요?</summary><p>아니요. 보관함은 내 PC의 사용자 폴더(%LOCALAPPDATA%\\SecondTrash) 안에 있고, 파일을 외부 서버로 보내지 않습니다. 인터넷은 Pro 라이선스 키를 확인할 때만 씁니다.</p></details>
     <details><summary>용량이 차서 지워진 파일도 되살릴 수 있나요?</summary><p>없습니다. 오래된 순서로 자동 삭제된 파일과 보관함에서 영구 삭제한 파일은 복구할 수 없으니, 중요한 파일을 자주 지운다면 용량을 넓게 잡아 두세요.</p></details>
     <details><summary>Mac과 Windows에서 같이 쓸 수 있나요?</summary><p>네. Pro 키 하나로 Mac과 Windows를 합쳐 컴퓨터 2대까지 쓸 수 있습니다. 컴퓨터를 바꿀 때는 메뉴의 "⭐ Second Trash Pro → 이 컴퓨터에서 라이선스 해제"를 누른 뒤 새 컴퓨터에서 같은 키를 입력하세요. <a href="../">Mac 버전 보기</a></p></details>

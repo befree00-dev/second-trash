@@ -369,7 +369,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="faq">
     <details open><summary>Can it recover files removed with Shift+Delete?</summary><p>Yes, with Pro. It keeps files removed with Shift+Delete from folders like Desktop, Documents, Downloads and Pictures, from hard drives other than C:, and from OneDrive and Dropbox folders. It works on NTFS drives only, so it can’t cover Shift+Delete on USB sticks (FAT/exFAT), network drives or the Google Drive G: drive. Files sent to the Recycle Bin there are still kept.</p></details>
     <details><summary>Does it work with OneDrive and Google Drive?</summary><p>Yes. Files you delete to the Recycle Bin from OneDrive, Dropbox and Google Drive (including the G: drive) are kept. “Online-only” files that were never downloaded have no content on your PC, so they can’t be kept. Restore those from the service’s own trash.</p></details>
-    <details><summary>Why do I see “Windows protected your PC”?</summary><p>The app is new, so it hasn’t built up a reputation with Microsoft yet. Click “More info → Run anyway” to install. The Microsoft Store version installs without this warning and is coming soon.</p></details>
+    <details><summary>Why do I see “Windows protected your PC”?</summary><p>The app is new, so it hasn’t built up a reputation with Microsoft yet. Click “More info → Run anyway” to install. The <a href="https://apps.microsoft.com/detail/9N5LBL9M73TC">Microsoft Store version</a> installs without this warning.</p></details>
     <details><summary>Are my files sent anywhere?</summary><p>No. The vault lives in your user folder (%LOCALAPPDATA%\SecondTrash), and files are never sent to any server. The internet is only used to check a Pro license key.</p></details>
     <details><summary>Can I recover files removed because the vault was full?</summary><p>No. Files removed oldest-first when the vault is full, and files you permanently delete from the vault, can’t be restored. If you often delete important files, choose a larger vault.</p></details>
     <details><summary>Can I use it on both Mac and Windows?</summary><p>Yes. One Pro key works on up to 2 computers, Mac and Windows combined. When you switch computers, choose “⭐ Second Trash Pro → Deactivate License on This Computer” in the menu, then enter the same key on the new one. <a href="../">See the Mac version</a></p></details>
@@ -393,7 +393,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 // 윈도우 설치 파일은 GitHub 릴리스 "windows-v버전"에 올립니다 (맥 DMG의 latest 링크와 섞이지 않도록)
 const DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/download/windows-v0.3.8/SecondTrash-Setup.exe";
 // Microsoft Store 주소 (심사 통과 후 넣으면 Store 버튼이 나타납니다)
-const STORE_URL = "";
+const STORE_URL = "https://apps.microsoft.com/detail/9N5LBL9M73TC";
 const BUY_URL = "https://buy.polar.sh/polar_cl_mHLp7INUAfR2G46XzkiNwdncIAjFyd5ol7PYg2UnPqo";
 const PRICE = "$9.99";
 // ▼ 방문 통계(GoatCounter) 코드: 가입할 때 정한 이름. 비워 두면 통계를 보내지 않습니다.
