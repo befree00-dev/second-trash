@@ -37,7 +37,7 @@ R = [
  ('<p>무료로 내려받아 바로 써 보세요. macOS 13 이상, Apple 실리콘과 Intel Mac 모두 지원합니다.</p>', '<p>무료로 내려받아 바로 써 보세요. Windows 10·11(64비트)을 지원합니다.</p>'),
  ('<div class="cta"><a class="btn dl" href="#">Mac용 무료 다운로드</a><a class="btn ghost" href="windows/">Windows용 다운로드</a></div>',
   '<div class="cta"><a class="btn dl" href="#">Windows용 무료 다운로드</a><a class="btn store" hidden href="#">Microsoft Store에서 받기</a><a class="btn ghost" href="../">Mac용 다운로드</a></div>'),
- ('<span>Second Trash (세컨 휴지통) · Mac용 휴지통 보완 앱 · <a href="windows/">Windows 버전</a></span><span><a href="privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>', '<span>Second Trash (세컨 휴지통) · Windows용 휴지통 보완 앱 · <a href="../">Mac 버전</a></span><span><a href="../privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>'),
+ ('<span>Second Trash (세컨 휴지통) · Mac용 휴지통 보완 앱 · <a href="windows/">Windows 버전</a></span><span><a href="guide/mac-trash-recovery/">휴지통 비운 파일 복구 안내</a> · <a href="privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>', '<span>Second Trash (세컨 휴지통) · Windows용 휴지통 보완 앱 · <a href="../">Mac 버전</a></span><span><a href="../privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span>'),
  ('// ▼ 판매·다운로드 주소 (여기 세 줄만 바꾸면 됩니다)\nconst DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg";',
   '// ▼ 판매·다운로드 주소 (여기 줄들만 바꾸면 됩니다)\n// 윈도우 설치 파일은 GitHub 릴리스 "windows-v버전"에 올립니다 (맥 DMG의 latest 링크와 섞이지 않도록)\nconst DOWNLOAD_URL = "' + WIN_URL + '";\n// Microsoft Store 주소 (심사 통과 후 넣으면 Store 버튼이 나타납니다. 예: https://apps.microsoft.com/detail/9XXXXXXXXXXX)\nconst STORE_URL = "' + STORE_URL + '";'),
  ("track('download-mac-ko')", "track('download-win-ko')"),

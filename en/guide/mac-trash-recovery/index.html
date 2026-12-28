@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to recover files after emptying the Trash on a Mac</title>
+<meta name="description" content="Emptied the Trash on your Mac? Check Time Machine, iCloud, your cloud drive’s own trash and other copies before you pay for recovery software. Time limits included.">
+<link rel="canonical" href="https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/">
+<link rel="alternate" hreflang="ko" href="https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/">
+<link rel="alternate" hreflang="en" href="https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to recover files after emptying the Trash on a Mac">
+<meta property="og:description" content="Five places to check, in order, and how long each one keeps your files.">
+<meta property="og:url" content="https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/">
+<meta property="og:image" content="https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../guide/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../guide/guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to recover files after emptying the Trash on a Mac","inLanguage":"en","datePublished":"2026-12-28","dateModified":"2026-12-28","image":"https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/cover.png","author":{"@type":"Organization","name":"Second Trash","url":"https://befree00-dev.github.io/second-trash/en/"},"mainEntityOfPage":"https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/"}
+</script>
+</head>
+<body>
+<nav><div>
+  <a class="brand" href="../../"><img src="../../../guide/icon.png" alt="">Second Trash</a>
+  <a class="lang" href="../../../guide/mac-trash-recovery/" hreflang="ko" lang="ko">한국어</a>
+  <a class="btn ghost home" href="../../">About the app</a>
+</div></nav>
+<main>
+<h1>How to recover files after emptying the Trash on a Mac</h1>
+<p class="by">December 28, 2026 · Written by the maker of Second Trash, a Mac app that keeps a copy of what you trash.</p>
+
+<div class="answer">
+<p><strong>macOS can’t undo Empty Trash, but a copy of your file may still exist somewhere else.</strong></p>
+<p>Check Time Machine, then iCloud, then the trash on your other cloud drives, then your mail and messages. Leave recovery software for last: on the internal SSD of a recent Mac, it is unlikely to work.</p>
+</div>
+
+<table>
+<thead><tr><th>Where the file was</th><th>Where to look</th><th>How long you have</th></tr></thead>
+<tbody>
+<tr><td>A Mac with Time Machine on</td><td>Time Machine</td><td data-l="Time limit">As long as the backup exists. The last 24 hours may be there even without the backup disk</td></tr>
+<tr><td>iCloud Drive</td><td>Recently Deleted on iCloud.com</td><td data-l="Time limit">30 days</td></tr>
+<tr><td>Google Drive</td><td>Trash on the Drive website</td><td data-l="Time limit">30 days</td></tr>
+<tr><td>Dropbox</td><td>Deleted files on the Dropbox website</td><td data-l="Time limit">30 days on Basic, Plus and Family; longer on business plans</td></tr>
+<tr><td>OneDrive</td><td>Recycle bin on the OneDrive website</td><td data-l="Time limit">30 days for personal accounts, usually 93 for work or school</td></tr>
+<tr><td>Only on your Mac</td><td>Copies in mail and messages, then recovery software</td><td data-l="Time limit">The sooner the better</td></tr>
+</tbody>
+</table>
+
+<h2>First, stop using the Mac</h2>
+<p>Don’t save new files or install anything. Once new data is written where your file used to be, no software can find it.</p>
+<p>Hold off on restarting too. When a Mac starts up, it sends its SSD a Trim command that marks deleted space as free to erase, and after that the data has most likely gone for good. You can check much of what follows from a phone or another computer.</p>
+<p>If you haven’t emptied the Trash yet, this is easy: Control-click the file in the Trash and choose <strong>Put Back</strong>.</p>
+
+<h2>1. Restore it from Time Machine</h2>
+<p>If you use Time Machine, this is your best option. The file comes back with its name and folder intact.</p>
+<ol>
+<li>Connect your backup disk if you have it.</li>
+<li>In Finder, open the folder the file was in.</li>
+<li>Press <kbd>⌘</kbd> <kbd>Space</kbd>, search for Time Machine and open it.</li>
+<li>Use the arrows beside the window to go back to a time before you deleted the file.</li>
+<li>Select the file and click <strong>Restore</strong>.</li>
+</ol>
+<p><strong>Try this even if the backup disk isn’t with you.</strong> Time Machine saves a local snapshot on the Mac about once an hour and keeps it for 24 hours, so a file you deleted today or yesterday may still be there. This only works if Time Machine was already set up and the disk had plenty of free space.</p>
+
+<h2>2. Check iCloud.com</h2>
+<p>Files deleted from iCloud Drive may still be on iCloud.com for 30 days. If you sync your Desktop and Documents folders to iCloud, that includes files from those folders.</p>
+<ol>
+<li>Sign in at <a href="https://www.icloud.com/iclouddrive">icloud.com/iclouddrive</a>.</li>
+<li>Click <strong>Recently Deleted</strong> in the sidebar.</li>
+<li>Select the file and click <strong>Recover</strong>.</li>
+</ol>
+<p>If it isn’t there, open <a href="https://www.icloud.com/recovery">icloud.com/recovery</a> and click <strong>Restore Files</strong>, since that list can differ. Files that have been permanently removed can’t be recovered either way.</p>
+<p>Photos deleted in the Photos app never go to the Mac’s Trash. Look in the <strong>Recently Deleted</strong> album in Photos instead.</p>
+
+<h2>3. Check the trash in Google Drive, Dropbox or OneDrive</h2>
+<p>Cloud drives keep their own trash on their website, so a file may still be there after you empty the Trash on your Mac. Sign in to the <strong>website</strong>, not the Mac app.</p>
+<ul>
+<li><strong>Google Drive</strong> keeps files in its trash for 30 days.</li>
+<li><strong>Dropbox</strong> keeps deleted files for 30 days on Basic, Plus and Family, and 180 days on Professional and Standard.</li>
+<li><strong>OneDrive</strong> keeps them for 30 days on personal accounts, and 93 days on work or school accounts unless an administrator changed it.</li>
+</ul>
+
+<h2>4. Look for another copy</h2>
+<p>If you ever sent or received the file, your search may end here.</p>
+<ul>
+<li>Attachments in your sent and received mail</li>
+<li>Conversations in Messages, WhatsApp, Slack or similar apps</li>
+<li>The original in your Downloads folder, a USB stick or an old computer</li>
+<li>The Files app on an iPhone or iPad where you opened it</li>
+</ul>
+<p>Search Spotlight for part of the name, or for a phrase you remember from the document. An earlier version may be saved under another name.</p>
+
+<h2>5. Try recovery software last</h2>
+<p>Recovery software looks for traces left on the disk, so the result depends on what kind of disk the file was on.</p>
+<h3>External hard drives</h3>
+<p>Worth a try. A spinning hard drive often keeps the contents of a deleted file until something overwrites it.</p>
+<h3>The Mac’s internal SSD</h3>
+<p>Keep your expectations low, because SSDs clean up freed space on their own. The Eclectic Light Company, a long-running Mac blog, calls the chances of recovering files from the internal SSD of an Apple silicon Mac or an Intel Mac with a T2 chip “diminishingly small.”</p>
+<p>If you still want to try:</p>
+<ul>
+<li>Install the software on an <strong>external disk</strong>, and save anything it recovers to an external disk too.</li>
+<li>Run the free scan and check that your file <strong>opens in the preview</strong> before you pay. If only the name shows up, the recovered file probably won’t open.</li>
+<li>If the file is critical, talk to a data recovery service before you make repeated attempts yourself.</li>
+</ul>
+
+<h2>Prepare for next time</h2>
+<h3>Turn on Time Machine</h3>
+<p>All it takes is an external disk. Only a backup protects you if the Mac itself breaks or goes missing.</p>
+<h3>Check whether the Trash empties itself</h3>
+<p>In Finder, open <strong>Settings → Advanced</strong> and look for “Remove items from the Trash after 30 days.” If it’s on, files disappear without you emptying anything.</p>
+<h3>Keep a copy that survives Empty Trash</h3>
+<p>I made <a href="../../">Second Trash</a> for this. When a file lands in the Trash, the app keeps a copy along with its original location. After you empty the Trash, click the file’s name in the menu bar and it goes back to its folder. It’s free for up to 1 GB.</p>
+<p>It has clear limits:</p>
+<ul>
+<li><strong>It can’t bring back files you deleted before installing it.</strong> For the file you’ve lost now, use steps 1 to 5.</li>
+<li>It keeps copies on the same disk, so it doesn’t replace a backup.</li>
+<li>When its storage is full, the oldest files are removed first.</li>
+<li>It doesn’t keep files deleted from external drives.</li>
+</ul>
+<div class="cta"><a class="btn dl" href="https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg">Download free for Mac</a><a class="btn ghost" href="../../">See how it works</a></div>
+<p class="src">macOS 13 or later, Apple silicon and Intel. It needs Full Disk Access to see the Trash.</p>
+
+<h2>Common questions</h2>
+<details><summary>Can I undo Empty Trash?</summary><p>No. You can undo moving a file to the Trash with ⌘Z, but not emptying it.</p></details>
+<details><summary>Is there a Terminal command that recovers emptied files?</summary><p>No. The Terminal tips you’ll find online mostly move files that are still in the Trash.</p></details>
+<details><summary>What about files removed with Delete Immediately?</summary><p>Look in the same places. The file skipped the Trash, but Time Machine and your cloud drive may still have it.</p></details>
+<details><summary>Why didn’t I get my storage back after emptying the Trash?</summary><p>A Time Machine local snapshot may still hold the deleted files. If so, that’s good news: step 1 may bring them back.</p></details>
+
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://support.apple.com/guide/mac-help/mh11422/mac">Apple: Restore items backed up with Time Machine</a></li>
+<li><a href="https://support.apple.com/102154">Apple: About Time Machine local snapshots</a></li>
+<li><a href="https://support.apple.com/en-us/111763">Apple: If you’re missing files in iCloud Drive</a></li>
+<li><a href="https://support.google.com/drive/answer/14933051">Google: What happens when you delete a file in Drive</a></li>
+<li><a href="https://help.dropbox.com/files-folders/restore-delete/data-retention-policy">Dropbox: How long deleted files are kept</a></li>
+<li><a href="https://support.microsoft.com/en-us/onedrive/restore-your-onedrive-files">Microsoft: Restore files deleted from OneDrive</a></li>
+<li><a href="https://eclecticlight.co/2025/03/25/better-security-means-less-recoverability/">The Eclectic Light Company: Better security means less recoverability</a></li>
+</ul>
+</main>
+<footer><div><span><a href="../../">Second Trash</a> · A safety net for the Mac Trash</span><span><a href="../../../privacy.html">Privacy</a> · © 2026 Second Trash</span></div></footer>
+<script data-goatcounter="https://secondtrash.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('a.dl').forEach(a => a.addEventListener('click', () => {
+  try { window.goatcounter.count({ path: 'download-mac-guide-en', title: 'download-mac-guide-en', event: true }); } catch (e) {}
+}));
+</script>
+</body>
+</html>
