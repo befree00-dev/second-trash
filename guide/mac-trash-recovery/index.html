@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>맥 휴지통 비운 파일 복구 방법: 확인할 순서 5단계</title>
+<meta name="description" content="맥에서 휴지통을 비웠다면 Time Machine, iCloud, 클라우드 휴지통, 다른 사본, 복구 프로그램 순서로 확인하세요. 각각 언제까지 되는지와 SSD에서 복구가 어려운 이유를 정리했습니다.">
+<link rel="canonical" href="https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/">
+<link rel="alternate" hreflang="ko" href="https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/">
+<link rel="alternate" hreflang="en" href="https://befree00-dev.github.io/second-trash/en/guide/mac-trash-recovery/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="맥 휴지통 비운 파일 복구 방법: 확인할 순서 5단계">
+<meta property="og:description" content="Time Machine, iCloud, 클라우드 휴지통, 다른 사본, 복구 프로그램 순서로 확인하세요.">
+<meta property="og:url" content="https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/">
+<meta property="og:image" content="https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"맥 휴지통 비운 파일 복구 방법: 확인할 순서 5단계","inLanguage":"ko","datePublished":"2026-12-28","dateModified":"2026-12-28","image":"https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/cover.png","author":{"@type":"Organization","name":"Second Trash","url":"https://befree00-dev.github.io/second-trash/"},"mainEntityOfPage":"https://befree00-dev.github.io/second-trash/guide/mac-trash-recovery/"}
+</script>
+</head>
+<body>
+<nav><div>
+  <a class="brand" href="../../"><img src="../icon.png" alt="">Second Trash</a>
+  <a class="lang" href="../../en/guide/mac-trash-recovery/" hreflang="en" lang="en">English</a>
+  <a class="btn ghost home" href="../../">앱 소개</a>
+</div></nav>
+<main>
+<h1>맥 휴지통을 비웠을 때<br>파일 복구하는 방법</h1>
+<p class="by">2026년 12월 28일 · 맥 휴지통 보완 앱 Second Trash를 만든 사람이 썼습니다.</p>
+
+<div class="answer">
+<p><strong>휴지통을 비운 파일은 맥에서 바로 되돌릴 수 없습니다. 하지만 다른 곳에 사본이 남아 있을 수 있습니다.</strong></p>
+<p>Time Machine, iCloud, 다른 클라우드의 휴지통, 메일이나 메신저 순서로 확인하세요. 복구 프로그램은 마지막입니다. 요즘 맥의 내장 SSD에서는 성공할 가능성이 낮습니다.</p>
+</div>
+
+<table>
+<thead><tr><th>파일이 있던 곳</th><th>확인할 곳</th><th>가능한 기간</th></tr></thead>
+<tbody>
+<tr><td>Time Machine을 켜 둔 맥</td><td>Time Machine</td><td data-l="기간">백업이 남아 있는 동안. 백업 디스크가 없어도 최근 24시간은 가능할 수 있음</td></tr>
+<tr><td>iCloud Drive</td><td>iCloud.com의 최근 삭제된 항목</td><td data-l="기간">30일</td></tr>
+<tr><td>Google Drive</td><td>Drive 웹사이트의 휴지통</td><td data-l="기간">30일</td></tr>
+<tr><td>Dropbox</td><td>Dropbox 웹사이트의 삭제된 파일</td><td data-l="기간">30일(Basic·Plus·Family), 업무용 요금제는 더 긺</td></tr>
+<tr><td>OneDrive</td><td>OneDrive 웹사이트의 휴지통</td><td data-l="기간">개인 계정 30일, 회사·학교 계정 보통 93일</td></tr>
+<tr><td>맥 안에만 있던 파일</td><td>메일·메신저의 사본, 복구 프로그램</td><td data-l="기간">빠를수록 유리</td></tr>
+</tbody>
+</table>
+
+<h2>먼저, 맥 사용을 멈추세요</h2>
+<p>파일을 새로 저장하거나 앱을 설치하지 마세요. 지운 파일이 있던 자리에 새 데이터가 쓰이면 복구 프로그램으로도 찾을 수 없습니다.</p>
+<p>재시동도 미루는 편이 좋습니다. 맥이 시동할 때 SSD에 "이 자리는 비었다"고 알리는 Trim이 실행되고, 그 뒤에는 데이터가 실제로 지워졌을 가능성이 커집니다. 아래 1~4번은 휴대폰이나 다른 컴퓨터에서 먼저 확인할 수 있는 것도 많습니다.</p>
+<p>혹시 아직 휴지통을 비우지 않았다면 간단합니다. 휴지통에서 파일을 Control-클릭하고 <strong>되돌려 놓기</strong>를 누르세요.</p>
+
+<h2>1. Time Machine에서 되돌리기</h2>
+<p>Time Machine을 쓰고 있었다면 가장 확실한 방법입니다. 원래 이름과 폴더 그대로 돌아옵니다.</p>
+<ol>
+<li>백업 디스크가 있으면 맥에 연결합니다.</li>
+<li>Finder에서 파일이 있던 폴더를 엽니다.</li>
+<li><kbd>⌘</kbd> <kbd>스페이스</kbd>로 Spotlight를 열고 Time Machine을 검색해 실행합니다.</li>
+<li>창 옆의 화살표로 파일을 지우기 전 시점을 찾습니다.</li>
+<li>파일을 선택하고 <strong>복원</strong>을 누릅니다.</li>
+</ol>
+<p><strong>백업 디스크가 옆에 없어도 열어 보세요.</strong> Time Machine은 약 한 시간마다 맥 안에 로컬 스냅샷을 만들고 24시간 동안 보관합니다. 어제나 오늘 지운 파일이라면 여기에 남아 있을 수 있습니다. 단, Time Machine을 설정해 둔 맥이어야 하고 저장 공간도 넉넉해야 합니다.</p>
+
+<h2>2. iCloud.com 확인하기</h2>
+<p>iCloud Drive에 있던 파일은 지운 뒤 30일 동안 iCloud.com에 남아 있을 수 있습니다. "데스크탑 및 문서 폴더"를 iCloud에 동기화하고 있었다면 바탕화면과 문서 폴더의 파일도 해당됩니다.</p>
+<ol>
+<li><a href="https://www.icloud.com/iclouddrive">icloud.com/iclouddrive</a>에 로그인합니다.</li>
+<li>사이드바에서 <strong>최근 삭제된 항목</strong>을 누릅니다.</li>
+<li>파일을 선택하고 <strong>복구</strong>를 누릅니다.</li>
+</ol>
+<p>거기에 없으면 <a href="https://www.icloud.com/recovery">icloud.com/recovery</a>의 <strong>파일 복원</strong>도 열어 보세요. 목록이 서로 다를 수 있습니다. 다만 영구적으로 삭제된 파일은 이 방법으로도 되찾을 수 없습니다.</p>
+<p>사진 앱에서 지운 사진은 맥 휴지통으로 가지 않습니다. 사진 앱의 <strong>최근 삭제된 항목</strong>을 확인하세요.</p>
+
+<h2>3. Google Drive, Dropbox, OneDrive 휴지통 확인하기</h2>
+<p>클라우드 폴더에 있던 파일은 웹사이트에 별도의 휴지통이 있습니다. 맥 휴지통을 비웠더라도 그쪽에는 남아 있을 수 있으니, 맥 앱이 아니라 <strong>웹사이트</strong>에 로그인해서 확인하세요.</p>
+<ul>
+<li><strong>Google Drive:</strong> 휴지통에서 30일 동안 보관됩니다.</li>
+<li><strong>Dropbox:</strong> Basic·Plus·Family는 30일, Professional·Standard는 180일 동안 복구할 수 있습니다.</li>
+<li><strong>OneDrive:</strong> 개인 계정은 30일, 회사·학교 계정은 관리자가 바꾸지 않았다면 93일입니다.</li>
+</ul>
+
+<h2>4. 다른 곳에 남은 사본 찾기</h2>
+<p>파일을 한 번이라도 주고받았다면 이 단계에서 끝날 수도 있습니다.</p>
+<ul>
+<li>보낸 메일함과 받은 메일의 첨부 파일</li>
+<li>카카오톡, 메시지, Slack 같은 메신저의 대화방</li>
+<li>다운로드 폴더에 남은 원본, USB 메모리, 예전에 쓰던 컴퓨터</li>
+<li>같은 파일을 열어 본 iPhone이나 iPad의 파일 앱</li>
+</ul>
+<p>Spotlight에서 파일 이름의 일부나 본문에 있던 단어로도 검색해 보세요. 다른 이름으로 저장한 버전이 나올 수 있습니다.</p>
+
+<h2>5. 마지막으로 복구 프로그램</h2>
+<p>복구 프로그램은 디스크에 남은 흔적을 찾습니다. 그래서 파일이 어디에 있었는지에 따라 결과가 크게 달라집니다.</p>
+<h3>외장 하드디스크</h3>
+<p>시도해 볼 만합니다. 하드디스크는 새 데이터가 덮어쓰기 전까지 내용이 남아 있는 경우가 많습니다.</p>
+<h3>맥 내장 SSD</h3>
+<p>기대를 낮추는 편이 좋습니다. SSD는 비워진 자리를 스스로 정리하기 때문입니다. 맥 전문 블로그 The Eclectic Light Company는 T2 칩이 있는 인텔 맥과 Apple 실리콘 맥의 내장 SSD에서 파일을 되살릴 가능성이 극히 낮다고 설명합니다.</p>
+<p>그래도 시도한다면 이렇게 하세요.</p>
+<ul>
+<li>프로그램을 파일이 있던 디스크가 아닌 <strong>외장 디스크</strong>에 설치하고, 복구한 파일도 외장 디스크에 저장합니다.</li>
+<li>무료 검사로 파일이 <strong>미리보기로 열리는지</strong> 확인한 다음에 결제합니다. 이름만 보이고 열리지 않으면 복구해도 쓸 수 없습니다.</li>
+<li>꼭 필요한 파일이라면 직접 여러 번 시도하기 전에 데이터 복구 업체에 먼저 문의합니다.</li>
+</ul>
+
+<h2>다음을 위해 해 둘 것</h2>
+<h3>Time Machine 켜기</h3>
+<p>외장 디스크 하나면 됩니다. 맥이 고장 나거나 없어진 경우까지 대비하는 방법은 백업뿐입니다.</p>
+<h3>휴지통 자동 비우기 확인하기</h3>
+<p>Finder의 <strong>설정 → 고급</strong>에 "휴지통에서 30일이 지난 항목 제거"가 있습니다. 켜져 있으면 직접 비우지 않아도 파일이 사라집니다.</p>
+<h3>휴지통을 비워도 남는 보관함 두기</h3>
+<p>제가 만든 <a href="../../">Second Trash</a>는 파일이 휴지통에 들어오는 순간 원래 위치와 함께 사본을 보관합니다. 휴지통을 비운 뒤에도 메뉴 막대에서 파일 이름을 누르면 원래 폴더로 돌아갑니다. 1GB까지 무료입니다.</p>
+<p>한계도 분명합니다.</p>
+<ul>
+<li><strong>설치하기 전에 지운 파일은 되살리지 못합니다.</strong> 지금 잃어버린 파일은 위의 1~5번으로 찾아야 합니다.</li>
+<li>같은 디스크에 보관하므로 백업을 대신하지 못합니다.</li>
+<li>보관함이 가득 차면 오래된 파일부터 지워집니다.</li>
+<li>외장 디스크에서 지운 파일은 보관하지 않습니다.</li>
+</ul>
+<div class="cta"><a class="btn dl" href="https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg">Mac용 무료 다운로드</a><a class="btn ghost" href="../../">어떤 앱인지 보기</a></div>
+<p class="src">macOS 13 이상, Apple 실리콘과 인텔 맥. 휴지통을 보려면 "전체 디스크 접근 권한"이 필요합니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<details><summary>휴지통 비우기를 취소할 수 있나요?</summary><p>아니요. 휴지통으로 옮긴 것은 ⌘Z로 되돌릴 수 있지만, 휴지통 비우기는 취소할 수 없습니다.</p></details>
+<details><summary>터미널 명령으로 복구할 수 있나요?</summary><p>비운 파일을 되살리는 명령은 없습니다. 인터넷에 나오는 터미널 방법은 대부분 아직 휴지통에 남아 있는 파일을 옮기는 것입니다.</p></details>
+<details><summary>"즉시 삭제"로 지운 파일도 같은 방법으로 찾나요?</summary><p>네. 휴지통을 거치지 않았을 뿐, 확인할 곳은 같습니다. Time Machine과 클라우드부터 보세요.</p></details>
+<details><summary>휴지통을 비웠는데 왜 저장 공간이 바로 늘지 않나요?</summary><p>Time Machine 로컬 스냅샷이 지운 파일을 아직 갖고 있을 수 있습니다. 이 경우에는 오히려 1번 방법으로 복구할 수 있다는 뜻입니다.</p></details>
+
+<h2>참고한 자료</h2>
+<ul class="src">
+<li><a href="https://support.apple.com/ko-kr/guide/mac-help/mh11422/mac">Apple: Time Machine으로 백업한 항목 복원</a></li>
+<li><a href="https://support.apple.com/102154">Apple: Time Machine 로컬 스냅샷</a></li>
+<li><a href="https://support.apple.com/ko-kr/111763">Apple: iCloud Drive에 누락된 파일이 있는 경우</a></li>
+<li><a href="https://support.google.com/drive/answer/14933051">Google: Drive에서 파일을 삭제하면 생기는 일</a></li>
+<li><a href="https://help.dropbox.com/files-folders/restore-delete/data-retention-policy">Dropbox: 삭제된 파일 보관 기간</a></li>
+<li><a href="https://support.microsoft.com/en-us/onedrive/restore-your-onedrive-files">Microsoft: OneDrive에서 삭제한 파일 복원</a></li>
+<li><a href="https://eclecticlight.co/2025/03/25/better-security-means-less-recoverability/">The Eclectic Light Company: 보안이 좋아질수록 복구는 어려워진다</a></li>
+</ul>
+</main>
+<footer><div><span><a href="../../">Second Trash</a> · Mac용 휴지통 보완 앱</span><span><a href="../../privacy.html">개인정보처리방침</a> · © 2026 Second Trash</span></div></footer>
+<script data-goatcounter="https://secondtrash.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('a.dl').forEach(a => a.addEventListener('click', () => {
+  try { window.goatcounter.count({ path: 'download-mac-guide-ko', title: 'download-mac-guide-ko', event: true }); } catch (e) {}
+}));
+</script>
+</body>
+</html>

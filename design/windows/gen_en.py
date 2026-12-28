@@ -38,7 +38,7 @@ R = [
  ('<p>Download it free and start right away. macOS 13 or later, on Apple silicon and Intel Macs.</p>', '<p>Download it free and start right away. Windows 10 and 11 (64-bit).</p>'),
  ('<div class="cta"><a class="btn dl" href="#">Download free for Mac</a><a class="btn ghost" href="windows/">Download for Windows</a></div>',
   '<div class="cta"><a class="btn dl" href="#">Download free for Windows</a><a class="btn store" hidden href="#">Get it from Microsoft Store</a><a class="btn ghost" href="../">Download for Mac</a></div>'),
- ('<span>Second Trash · A safety net for the Mac Trash · <a href="windows/">Windows version</a></span><span><a href="../privacy.html">Privacy</a> · © 2026 Second Trash</span>', '<span>Second Trash · A safety net for the Windows Recycle Bin · <a href="../">Mac version</a></span><span><a href="../../privacy.html">Privacy</a> · © 2026 Second Trash</span>'),
+ ('<span>Second Trash · A safety net for the Mac Trash · <a href="windows/">Windows version</a></span><span><a href="guide/mac-trash-recovery/">Recover emptied files</a> · <a href="../privacy.html">Privacy</a> · © 2026 Second Trash</span>', '<span>Second Trash · A safety net for the Windows Recycle Bin · <a href="../">Mac version</a></span><span><a href="../../privacy.html">Privacy</a> · © 2026 Second Trash</span>'),
  ('// Sales and download links\nconst DOWNLOAD_URL = "https://github.com/befree00-dev/second-trash/releases/latest/download/SecondTrash.dmg";',
   '// Sales and download links\n// 윈도우 설치 파일은 GitHub 릴리스 "windows-v버전"에 올립니다 (맥 DMG의 latest 링크와 섞이지 않도록)\nconst DOWNLOAD_URL = "' + WIN_URL + '";\n// Microsoft Store 주소 (심사 통과 후 넣으면 Store 버튼이 나타납니다)\nconst STORE_URL = "' + STORE_URL + '";'),
  ("track('download-mac-en')", "track('download-win-en')"),
